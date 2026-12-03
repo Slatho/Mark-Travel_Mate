@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Mark Travel Mate — discover bus routes, book your next journey and connect with trusted transport operators.">
+  <title>Mark Travel Mate | Your Journey, Simplified.</title>
+  <link rel="icon" type="image/png" href="assets/mark-travel-mate-logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement"><span class="live-dot"></span> A smarter way to plan your next journey <span class="announcement-right">BOTSWANA · SOUTHERN AFRICA</span></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Mark Travel Mate home" data-view="home">
+      <span class="brand-symbol">M<span>↗</span></span>
+      <span class="brand-copy"><strong>MARK</strong><small>TRAVEL MATE</small></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <button class="nav-link active" data-view="home">Home</button>
+      <button class="nav-link" data-view="book">Find a trip</button>
+      <button class="nav-link" data-view="trips">My bookings</button>
+      <button class="nav-link" data-view="operator">For operators</button>
+    </nav>
+    <div class="header-actions">
+      <button class="btn btn-quiet" id="login-open">Sign in</button>
+      <button class="btn btn-gold btn-small" id="register-open">Create account <span>↗</span></button>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation">☰</button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="view active" id="view-home">
+      <div class="hero">
+        <div class="hero-glow"></div>
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> THE JOURNEY STARTS HERE</div>
+          <h1>Go further.<br><em>Travel better.</em></h1>
+          <p class="hero-intro">Find your route, choose your seat and book with confidence. One place to connect passengers, professional drivers and trusted bus companies.</p>
+          <div class="hero-actions">
+            <button class="btn btn-gold btn-large" data-view="book">Explore bus trips <span>↗</span></button>
+            <button class="btn btn-outline btn-large" data-view="operator">List your fleet</button>
+          </div>
+          <div class="hero-proof"><span class="proof-stars">✦ ✦ ✦</span><span>One platform. More ways to move.</span></div>
+        </div>
+        <div class="hero-art-wrap">
+          <img class="hero-art" src="assets/mark-travel-mate-logo.png" alt="Mark Travel Mate gold globe, road and coach emblem with the brand tagline">
+          <div class="hero-art-caption"><span class="caption-line"></span><span>YOUR JOURNEY, SIMPLIFIED.</span></div>
+        </div>
+        <div class="hero-bottom-note"><span>01 / 04</span><span>DISCOVER · BOOK · DEPART</span></div>
+      </div>
+
+      <section class="search-panel" aria-label="Search for a bus trip">
+        <div class="search-heading"><div><span class="mini-label">PLAN YOUR JOURNEY</span><h2>Where are you going?</h2></div><span class="search-badge">BUS TRAVEL</span></div>
+        <form id="home-search" class="search-grid">
+          <label class="field"><span>FROM</span><select id="home-from" required><option value="">Choose departure</option></select></label>
+          <div class="swap-wrap"><button class="swap-button" type="button" id="swap-routes" aria-label="Swap route">↔</button></div>
+          <label class="field"><span>TO</span><select id="home-to" required><option value="">Choose destination</option></select></label>
+          <label class="field"><span>TRAVEL DATE</span><input id="home-date" type="date" required></label>
+          <label class="field"><span>PASSENGERS</span><select id="home-passengers"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+          <button class="btn btn-gold search-submit" type="submit">Search trips <span>→</span></button>
+        </form>
+      </section>
+
+      <section class="section-block destinations-block">
+        <div class="section-top"><div><span class="mini-label">POPULAR CONNECTIONS</span><h2>Find your next <em>destination.</em></h2></div><button class="text-link" data-view="book">View all routes ↗</button></div>
+        <div class="destination-grid" id="destination-grid">
+          <button class="destination-card" data-route="Gaborone|Francistown"><span class="destination-code">GBE <i>→</i> FRW</span><strong>Gaborone <span>to</span> Francistown</strong><small>Explore the north</small></button>
+          <button class="destination-card" data-route="Gaborone|Palapye"><span class="destination-code">GBE <i>→</i> PAE</span><strong>Gaborone <span>to</span> Palapye</strong><small>Connect the central region</small></button>
+          <button class="destination-card" data-route="Francistown|Gaborone"><span class="destination-code">FRW <i>→</i> GBE</span><strong>Francistown <span>to</span> Gaborone</strong><small>Southbound journeys</small></button>
+        </div>
+      </section>
+
+      <section class="feature-strip">
+        <div><span class="feature-icon">⌖</span><strong>Simple bookings</strong><small>Choose a route and reserve your seat.</small></div>
+        <div><span class="feature-icon">◇</span><strong>Verified operators</strong><small>Companies and drivers are reviewed.</small></div>
+        <div><span class="feature-icon">▤</span><strong>One travel profile</strong><small>Keep your bookings in one place.</small></div>
+      </section>
+
+      <section class="section-block operator-callout">
+        <div><span class="mini-label">GROW WITH MARK</span><h2>Own a fleet? <em>Bring it on board.</em></h2><p>Register your bus company, add vehicles, publish intercity trips and manage bookings from one operator space.</p></div>
+        <button class="btn btn-gold btn-large" data-view="operator">Register as an operator ↗</button>
+      </section>
+    </section>
+
+    <section class="view page-view" id="view-book">
+      <div class="page-heading"><div><span class="mini-label">PLAN YOUR JOURNEY</span><h1>Find a <em>trip.</em></h1><p>Compare approved operators, departure times and fares.</p></div><div class="heading-mark">MARK <span>TRAVEL MATE</span></div></div>
+      <form id="trip-search" class="filter-bar">
+        <label class="field"><span>FROM</span><select id="search-from"><option value="">Any departure</option></select></label>
+        <label class="field"><span>TO</span><select id="search-to"><option value="">Any destination</option></select></label>
+        <label class="field"><span>DATE</span><input id="search-date" type="date"></label>
+        <button class="btn btn-gold" type="submit">Search <span>→</span></button>
+      </form>
+      <div class="results-toolbar"><div><span class="mini-label">AVAILABLE DEPARTURES</span><h2 id="results-title">Discover bus trips</h2></div><span class="result-count" id="result-count">0 trips</span></div>
+      <div class="trip-list" id="trip-list"></div>
+    </section>
+
+    <section class="view page-view" id="view-trips">
+      <div class="page-heading"><div><span class="mini-label">YOUR TRAVEL SPACE</span><h1>My <em>bookings.</em></h1><p>Your upcoming journeys and previous reservations.</p></div></div>
+      <div class="tabs-row" id="booking-tabs"><button class="tab-button active" data-booking-tab="upcoming">Upcoming</button><button class="tab-button" data-booking-tab="past">Past</button><button class="tab-button" data-booking-tab="cancelled">Cancelled</button></div>
+      <div class="booking-list" id="booking-list"></div>
+    </section>
+
+    <section class="view page-view" id="view-profile">
+      <div class="page-heading"><div><span class="mini-label">YOUR ACCOUNT</span><h1>Travel <em>profile.</em></h1><p>Manage your personal details and account preferences.</p></div></div>
+      <div id="profile-content" class="profile-content"></div>
+    </section>
+
+    <section class="view page-view" id="view-driver">
+      <div class="page-heading"><div><span class="mini-label">DRIVER SPACE</span><h1>Driver <em>portal.</em></h1><p>Apply to drive with Mark Travel Mate and follow your verification status.</p></div><span class="portal-chip">DRIVER</span></div>
+      <div id="driver-content"></div>
+    </section>
+
+    <section class="view page-view" id="view-operator">
+      <div class="page-heading"><div><span class="mini-label">TRANSPORT PARTNERS</span><h1>Move business <em>forward.</em></h1><p>Manage your company, fleet, scheduled services and passenger bookings.</p></div><span class="portal-chip">OPERATOR</span></div>
+      <div id="operator-content"></div>
+    </section>
+
+    <section class="view page-view" id="view-admin">
+      <div class="page-heading"><div><span class="mini-label">PLATFORM CONTROL</span><h1>Admin <em>centre.</em></h1><p>Review applications and monitor activity across the Mark Travel Mate platform.</p></div><span class="portal-chip portal-chip-gold">SUPER ADMIN</span></div>
+      <div id="admin-content"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand"><span class="brand-symbol">M<span>↗</span></span><div><strong>MARK TRAVEL MATE</strong><small>YOUR JOURNEY, SIMPLIFIED.</small></div></div>
+    <div class="footer-links"><button data-view="book">Find a trip</button><button data-view="driver">Become a driver</button><button data-view="operator">For bus companies</button><button data-view="admin">Admin access</button></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> Mark Travel Mate. All rights reserved.</span><span>BUILT FOR BETTER JOURNEYS</span></div>
+  </footer>
+
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <button class="active" data-view="home"><span>⌂</span><small>Home</small></button>
+    <button data-view="book"><span>⌕</span><small>Book</small></button>
+    <button data-view="trips"><span>▣</span><small>Trips</small></button>
+    <button data-view="profile"><span>♙</span><small>Profile</small></button>
+  </nav>
+
+  <div class="modal-backdrop" id="auth-modal" aria-hidden="true">
+    <section class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close">×</button>
+      <div class="modal-brand"><span class="brand-symbol">M<span>↗</span></span><div><strong>MARK</strong><small>TRAVEL MATE</small></div></div>
+      <div class="auth-tabs"><button class="auth-tab active" data-auth-tab="login">Sign in</button><button class="auth-tab" data-auth-tab="register">Create account</button></div>
+      <h2 id="auth-title">Welcome <em>back.</em></h2>
+      <p class="modal-intro" id="auth-intro">Sign in to manage your bookings and travel profile.</p>
+      <form id="auth-form" class="auth-form"></form>
+      <div id="auth-error" class="form-message" role="status"></div>
+      <div class="demo-note"><strong>Demo administrator</strong><span>admin@marktravelmate.demo · MarkDemo2026!</span><small>For local preview only. Change before any real deployment.</small></div>
+    </section>
+  </div>
+
+  <div class="modal-backdrop" id="booking-modal" aria-hidden="true">
+    <section class="auth-modal booking-modal" role="dialog" aria-modal="true" aria-labelledby="booking-modal-title">
+      <button class="modal-close" type="button" data-close-booking aria-label="Close">×</button>
+      <span class="mini-label">RESERVE YOUR SEAT</span>
+      <h2 id="booking-modal-title">Complete your <em>booking.</em></h2>
+      <div id="booking-modal-body"></div>
+      <div id="booking-error" class="form-message" role="status"></div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
